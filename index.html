@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster in the City</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Monster in the City 👾💥🏢</h1>
+    <div id="game-container">
+        <div id="status-panel">
+            <div>City Health: <span id="city-health"></span></div>
+            <div>Walls: <span id="wall-count"></span></div>
+             <div class="controls">
+                <span>Tool:</span>
+                <button id="tool-wall" class="tool-button active">Wall 🧱</button>
+            </div>
+            <button id="restart-button">Restart ♻️</button>
+        </div>
+        <div id="game-grid"></div>
+        <div id="game-over" class="hidden">
+            <h2>GAME OVER 💔</h2>
+            <p>The monster has destroyed the city!</p>
+        </div>
+         <div id="game-won" class="hidden">
+            <h2>YOU WON! 🏆</h2>
+            <p>You have defended the city!</p>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
